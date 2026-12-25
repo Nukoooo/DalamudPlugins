@@ -1,4 +1,7 @@
  # DalamudPlugins
+
+不维护了咪
+ 
  ## Repo url
  ```https://github.com/Nukoooo/DalamudPlugins/raw/dev/pluginmaster.json```
  ## Plugins
